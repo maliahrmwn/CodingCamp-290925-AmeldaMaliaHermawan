@@ -19,8 +19,8 @@ This app helps you manage tasks with deadlines and filter them easily.
 
 ## 📸 Preview
 
-![Preview Screenshot](./screenshot.png)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2c601475-ee19-49e0-9e33-09b3d3ecd60e" />
+<img width="1906" height="631" alt="image" src="https://github.com/user-attachments/assets/fef08897-06c9-49e7-9a82-590c2b25831b" />
+
 
 
 ---
